@@ -1,0 +1,152 @@
+@media screen and (min-width:320px) and (max-width:768px) {
+
+    .search1 {
+        margin-left: 10px;
+        font-size: 30px;
+    }
+
+    .search2 {
+        margin-left: 10;
+        font-size: 30px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+
+    .btn-danger {
+        padding: 5px 20px !important;
+    }
+
+    .work {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .work h1 {
+        position: absolute;
+        top: 40px;
+        left: 100px;
+        font-size: 2.5rem;
+    }
+
+    .logo {
+        width: 110px;
+        height: 27px;
+    }
+
+    .logo img {
+        width: 100%;
+        height: 100%;
+        margin-left: -10px;
+    }
+
+    span.navbar-toggler-icon {
+        font-size: 20px !important;
+    }
+
+    .bodyimg {
+        flex-direction: column;
+    }
+
+    .bodyimg img {
+        width: 240px;
+        height: 200px;
+    }
+
+    .bodyimg h1 {
+        font-size: 2rem;
+        text-align: center;
+        line-height: 35px;
+    }
+
+    .bodyimg span {
+        font-size: 1rem;
+    }
+
+    .bodyimg a {
+        padding: 5px 20px;
+        font-size: 15px;
+    }
+
+    .say {
+        margin: 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .say img {
+        width: 72px;
+        height: 72px;
+    }
+
+    .about {
+        text-align: center;
+    }
+
+
+    .line h2 {
+        /* font-size: 20px; */
+        margin-left: 35px;
+    }
+
+    .calculate {
+        margin-top: -28px;
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .dots {
+        margin-top: 0;
+    }
+
+    input[type="text"] {
+        margin-top: 8px;
+
+    }
+
+    .calculates {
+        margin-top: 40px;
+    }
+
+
+    .about hr {
+        width: 175px;
+        border: 0;
+        border-top: 4px solid #ff4d00;
+        margin-left: 60px;
+        margin-top: 0;
+    
+    }
+
+    .heading h1{
+        font-size: 18px;
+        margin-left: 20px;
+        font-weight: 900;
+    }
+    .icon {
+    display: flex;
+    margin-right: 20px;
+}
+
+    .icon i{
+        padding: 6px 12px;
+    }
+
+    .name {
+    background: #ff4d00;
+    color: #fff;
+    text-align: center;
+    border-radius: 30px;
+    width: 200px;
+}
+
+.name h4 {
+    margin-top: 3px;
+}
+
+.name p{
+    margin-top: 0;
+    margin-bottom: 6px;
+}
+}
